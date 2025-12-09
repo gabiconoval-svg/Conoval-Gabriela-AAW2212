@@ -1,1 +1,1 @@
-
+Acesta este continutul din 1.txt
